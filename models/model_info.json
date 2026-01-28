@@ -1,0 +1,17 @@
+{
+    "algorithm": "LinearRegression",
+    "coefficient": 9.892351185907458,
+    "intercept": 53.0284804431646,
+    "test_size": 0.2,
+    "random_state": 42,
+    "n_samples": 365,
+    "n_train": 292,
+    "n_test": 73,
+    "metrics": {
+        "mse": 442.6195388289372,
+        "rmse": 21.038525110590268,
+        "mae": 16.107169104015426,
+        "r2_score": 0.9214037184887098
+    },
+    "training_date": "2026-01-28T15:03:02.360178"
+}

@@ -1,0 +1,59 @@
+================================================================================
+                    MAGIC GELATO - ICE CREAM SALES PREDICTION
+                         Machine Learning Project
+================================================================================
+
+PROJECT OVERVIEW
+----------------
+This project implements a Machine Learning solution to predict daily ice cream
+sales based on temperature data. The model helps ice cream shop owners optimize
+their production planning, reducing waste and maximizing profits.
+
+BUSINESS PROBLEM
+----------------
+Ice cream shops face a common challenge: predicting how much ice cream to
+produce each day. Producing too much leads to waste and financial losses,
+while producing too little means lost sales opportunities and unhappy customers.
+
+Temperature is a key factor that influences ice cream consumption. On hot days,
+people tend to buy more ice cream, while on cooler days, sales typically drop.
+
+SOLUTION
+--------
+We developed a Linear Regression model that takes temperature as input and
+predicts the expected number of ice cream units to be sold. The solution includes:
+
+1. Data Generation: Synthetic dataset simulating realistic sales patterns
+2. Exploratory Data Analysis: Visual insights into temperature-sales relationship
+3. Model Training: Scikit-learn Linear Regression implementation
+4. Experiment Tracking: MLflow for model versioning and metrics logging
+5. Cloud Integration: Azure Machine Learning for scalable deployment
+
+DATASET DESCRIPTION
+-------------------
+- Feature: Temperature (°C) - Range: 15°C to 40°C
+- Target: Ice cream sales (units) - Range: ~150 to ~450 units
+- Samples: 365 records (simulating one year of daily data)
+- Correlation: Strong positive correlation (~0.95) between temperature and sales
+
+MODEL DETAILS
+-------------
+- Algorithm: Linear Regression
+- Formula: Sales = Coefficient × Temperature + Intercept
+- Expected Performance: R² > 0.90
+
+TECHNOLOGIES USED
+-----------------
+- Python 3.9+
+- Pandas & NumPy for data manipulation
+- Scikit-learn for machine learning
+- MLflow for experiment tracking
+- Azure Machine Learning for cloud computing
+- Matplotlib & Seaborn for visualization
+
+AUTHOR
+------
+Lucas de Castro Nizio
+lucasnizio23@gmail.com
+
+================================================================================
